@@ -1,0 +1,101 @@
+ticket_id,text,category
+1,"My account is locked and I can't access my emails. This is urgent as I need to send important documents.",account
+2,"The website is down and I can't place my order. This is causing me a lot of frustration.",technical
+3,"I received the wrong item in my delivery. The package was supposed to have a blue shirt but I got a red one.",delivery
+4,"How do I update my billing address? I moved recently and need to change it.",billing
+5,"The app keeps crashing when I try to upload photos. It's very annoying.",technical
+6,"I forgot my password and can't reset it. Please help me recover my account.",account
+7,"My order hasn't arrived yet and it's been over a week. What's the status?",delivery
+8,"Can you explain how the premium subscription works? I'm interested in upgrading.",general
+9,"The payment didn't go through and I was charged twice. Please refund the extra amount.",billing
+10,"The system is slow and unresponsive. This is affecting my work productivity.",technical
+11,"I need to cancel my subscription. How can I do that?",account
+12,"The delivery was damaged during shipping. The box was crushed.",delivery
+13,"How do I contact customer support? I have a question about my order.",general
+14,"My credit card information is not being accepted. It says invalid card.",billing
+15,"The software update broke my existing features. Nothing works now.",technical
+16,"I want to change my email address associated with the account.",account
+17,"The tracking number doesn't work. I can't see where my package is.",delivery
+18,"What are the return policies? I need to return an item.",general
+19,"I was overcharged on my bill. The amount is higher than expected.",billing
+20,"The server is down and I can't access the service. This is critical for my business.",technical
+21,"How do I add a new user to my account?",account
+22,"The delivery arrived late and the food was cold.",delivery
+23,"Can you provide more information about your products?",general
+24,"My payment was declined but I have sufficient funds.",billing
+25,"The application crashes on startup. I can't use it at all.",technical
+26,"I need to update my profile information.",account
+27,"The package was stolen from my doorstep.",delivery
+28,"How do I use the new feature? I need a tutorial.",general
+29,"The invoice shows incorrect charges. Please correct it.",billing
+30,"The network connection is unstable. Keeps disconnecting.",technical
+31,"I want to delete my account permanently.",account
+32,"The item I received is defective. It doesn't work.",delivery
+33,"What are your business hours? When can I call?",general
+34,"My refund hasn't been processed yet. It's been days.",billing
+35,"The database is corrupted and I lost all my data.",technical
+36,"How do I change my password?",account
+37,"The shipping cost was higher than quoted.",delivery
+38,"I have a question about the warranty.",general
+39,"The transaction failed and I was charged anyway.",billing
+40,"The system is overloaded and slow.",technical
+41,"I need to recover my deleted emails.",account
+42,"The delivery address was wrong. Went to the wrong place.",delivery
+43,"How do I download the app?",general
+44,"My account balance is incorrect.",billing
+45,"The software has a bug that prevents login.",technical
+46,"I want to merge two accounts.",account
+47,"The package was missing items.",delivery
+48,"What payment methods do you accept?",general
+49,"The bill was sent to the wrong address.",billing
+50,"The service is unavailable in my region.",technical
+51,"How do I export my data?",account
+52,"The delivery was rescheduled without notice.",delivery
+53,"Can you recommend similar products?",general
+54,"I was charged for a service I didn't use.",billing
+55,"The update caused compatibility issues.",technical
+56,"I need to add a payment method.",account
+57,"The item arrived broken.",delivery
+58,"How do I contact support via chat?",general
+59,"The subscription auto-renewed without permission.",billing
+60,"The server response time is too slow.",technical
+61,"I forgot my username.",account
+62,"The delivery was delayed due to weather.",delivery
+63,"What are the system requirements?",general
+64,"My credit card was charged twice.",billing
+65,"The application freezes randomly.",technical
+66,"How do I reset my password?",account
+67,"The package was left at the wrong door.",delivery
+68,"I need help with installation.",general
+69,"The invoice amount is wrong.",billing
+70,"The network is down.",technical
+71,"I want to change my username.",account
+72,"The delivery arrived on time but incomplete.",delivery
+73,"How do I update the software?",general
+74,"My payment was refunded but not credited.",billing
+75,"The system crashed during use.",technical
+76,"I need to verify my email.",account
+77,"The shipping label was incorrect.",delivery
+78,"What languages do you support?",general
+79,"The bill payment failed.",billing
+80,"The app is not compatible with my device.",technical
+81,"How do I deactivate my account?",account
+82,"The item was the wrong size.",delivery
+83,"Can you provide a user manual?",general
+84,"I was undercharged on my bill.",billing
+85,"The software license expired.",technical
+86,"I need to update my contact information.",account
+87,"The delivery was lost in transit.",delivery
+88,"How do I report a bug?",general
+89,"The transaction was unauthorized.",billing
+90,"The service is intermittent.",technical
+91,"I want to change my subscription plan.",account
+92,"The package arrived damaged.",delivery
+93,"What are your privacy policies?",general
+94,"My account was hacked.",billing
+95,"The update broke existing functionality.",technical
+96,"How do I add a secondary email?",account
+97,"The delivery was returned to sender.",delivery
+98,"I need customer support phone number.",general
+99,"The chargeback was processed.",billing
+100,"The system is down for maintenance.",technical

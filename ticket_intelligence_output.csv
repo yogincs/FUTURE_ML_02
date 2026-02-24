@@ -1,0 +1,101 @@
+ticket_id,original_text,predicted_category,priority_level,confidence_score
+1,My account is locked and I can't access my emails. This is urgent as I need to send important documents.,technical,HIGH,0.23089186815739113
+2,The website is down and I can't place my order. This is causing me a lot of frustration.,technical,HIGH,0.39684388100930235
+3,I received the wrong item in my delivery. The package was supposed to have a blue shirt but I got a red one.,delivery,LOW,0.4912387510373968
+4,How do I update my billing address? I moved recently and need to change it.,billing,LOW,0.3225828347870039
+5,The app keeps crashing when I try to upload photos. It's very annoying.,technical,HIGH,0.24892090529621627
+6,I forgot my password and can't reset it. Please help me recover my account.,account,LOW,0.39077949565109077
+7,My order hasn't arrived yet and it's been over a week. What's the status?,delivery,LOW,0.40567137560204736
+8,Can you explain how the premium subscription works? I'm interested in upgrading.,general,MEDIUM,0.3616498259434807
+9,The payment didn't go through and I was charged twice. Please refund the extra amount.,billing,HIGH,0.42070820681618765
+10,The system is slow and unresponsive. This is affecting my work productivity.,technical,MEDIUM,0.4282981313434183
+11,I need to cancel my subscription. How can I do that?,general,HIGH,0.24160615978177807
+12,The delivery was damaged during shipping. The box was crushed.,delivery,LOW,0.4655923718681542
+13,How do I contact customer support? I have a question about my order.,general,MEDIUM,0.3012781106795314
+14,My credit card information is not being accepted. It says invalid card.,billing,LOW,0.3895546160252113
+15,The software update broke my existing features. Nothing works now.,technical,LOW,0.4526038348937315
+16,I want to change my email address associated with the account.,account,LOW,0.3596168814243147
+17,The tracking number doesn't work. I can't see where my package is.,delivery,LOW,0.39699370310365195
+18,What are the return policies? I need to return an item.,general,MEDIUM,0.3916385184139689
+19,I was overcharged on my bill. The amount is higher than expected.,billing,HIGH,0.23773708833475907
+20,The server is down and I can't access the service. This is critical for my business.,technical,HIGH,0.44293115153362705
+21,How do I add a new user to my account?,account,LOW,0.34105652192594244
+22,The delivery arrived late and the food was cold.,delivery,MEDIUM,0.49397339254883843
+23,Can you provide more information about your products?,general,HIGH,0.25056830410515507
+24,My payment was declined but I have sufficient funds.,billing,HIGH,0.3618785969705387
+25,The application crashes on startup. I can't use it at all.,technical,HIGH,0.4333761255682746
+26,I need to update my profile information.,account,LOW,0.3704041131445794
+27,The package was stolen from my doorstep.,delivery,LOW,0.4341336443713824
+28,How do I use the new feature? I need a tutorial.,general,MEDIUM,0.36277583781403644
+29,The invoice shows incorrect charges. Please correct it.,billing,HIGH,0.3872739248214059
+30,The network connection is unstable. Keeps disconnecting.,technical,LOW,0.4332220983026881
+31,I want to delete my account permanently.,technical,HIGH,0.21520906331409928
+32,The item I received is defective. It doesn't work.,delivery,HIGH,0.2882732644569828
+33,What are your business hours? When can I call?,general,MEDIUM,0.366001194417842
+34,My refund hasn't been processed yet. It's been days.,delivery,HIGH,0.2256638747384623
+35,The database is corrupted and I lost all my data.,technical,LOW,0.3771410960520679
+36,How do I change my password?,account,LOW,0.37674574204585076
+37,The shipping cost was higher than quoted.,delivery,LOW,0.3855821533961122
+38,I have a question about the warranty.,general,LOW,0.370972042334745
+39,The transaction failed and I was charged anyway.,billing,HIGH,0.4207932166709184
+40,The system is overloaded and slow.,technical,MEDIUM,0.314961393882991
+41,I need to recover my deleted emails.,account,LOW,0.39126311569462685
+42,The delivery address was wrong. Went to the wrong place.,delivery,LOW,0.4500024873624254
+43,How do I download the app?,general,MEDIUM,0.36113516143870733
+44,My account balance is incorrect.,billing,LOW,0.3759374666192715
+45,The software has a bug that prevents login.,general,HIGH,0.2563187159044521
+46,I want to merge two accounts.,technical,HIGH,0.21520906331409928
+47,The package was missing items.,delivery,LOW,0.4763407743994647
+48,What payment methods do you accept?,general,MEDIUM,0.3378465121803834
+49,The bill was sent to the wrong address.,billing,LOW,0.3720004948030815
+50,The service is unavailable in my region.,technical,LOW,0.429695444802012
+51,How do I export my data?,account,HIGH,0.2974648758455203
+52,The delivery was rescheduled without notice.,delivery,LOW,0.4348371197161609
+53,Can you recommend similar products?,general,LOW,0.370972042334745
+54,I was charged for a service I didn't use.,technical,HIGH,0.29511929121798003
+55,The update caused compatibility issues.,technical,LOW,0.3936966610842439
+56,I need to add a payment method.,account,LOW,0.34459228063898845
+57,The item arrived broken.,delivery,LOW,0.46522673630380984
+58,How do I contact support via chat?,general,MEDIUM,0.37919885046674034
+59,The subscription auto-renewed without permission.,billing,LOW,0.34018854518757347
+60,The server response time is too slow.,technical,MEDIUM,0.4130324225317783
+61,I forgot my username.,account,LOW,0.32236987082028806
+62,The delivery was delayed due to weather.,delivery,MEDIUM,0.4398069027833772
+63,What are the system requirements?,general,MEDIUM,0.3461785982791915
+64,My credit card was charged twice.,billing,HIGH,0.4473863741361345
+65,The application freezes randomly.,technical,LOW,0.40979779747973744
+66,How do I reset my password?,account,LOW,0.3814083915029657
+67,The package was left at the wrong door.,delivery,LOW,0.4574243715248407
+68,I need help with installation.,general,LOW,0.3759763433555599
+69,The invoice amount is wrong.,billing,LOW,0.3750138865271127
+70,The network is down.,technical,HIGH,0.4332220983026881
+71,I want to change my username.,account,HIGH,0.2562048355072211
+72,The delivery arrived on time but incomplete.,delivery,MEDIUM,0.5039234021752634
+73,How do I update the software?,general,MEDIUM,0.3232277044807167
+74,My payment was refunded but not credited.,billing,HIGH,0.21938580119407725
+75,The system crashed during use.,technical,HIGH,0.4272468729526403
+76,I need to verify my email.,account,LOW,0.387635878843442
+77,The shipping label was incorrect.,delivery,HIGH,0.23575934119375436
+78,What languages do you support?,general,HIGH,0.2534676977105273
+79,The bill payment failed.,billing,LOW,0.40437030415740616
+80,The app is not compatible with my device.,technical,LOW,0.38172448412960486
+81,How do I deactivate my account?,billing,HIGH,0.22401007272937773
+82,The item was the wrong size.,delivery,LOW,0.44122246589214764
+83,Can you provide a user manual?,general,LOW,0.36507247665973414
+84,I was undercharged on my bill.,billing,HIGH,0.23728452049167745
+85,The software license expired.,technical,LOW,0.39085628602992867
+86,I need to update my contact information.,account,LOW,0.3653648549933572
+87,The delivery was lost in transit.,delivery,LOW,0.4451833881441647
+88,How do I report a bug?,general,MEDIUM,0.370972042334745
+89,The transaction was unauthorized.,billing,LOW,0.37300575327870883
+90,The service is intermittent.,technical,LOW,0.43409455464103974
+91,I want to change my subscription plan.,technical,HIGH,0.20704619994498827
+92,The package arrived damaged.,delivery,LOW,0.5172635113980362
+93,What are your privacy policies?,general,MEDIUM,0.3931821575772987
+94,My account was hacked.,billing,LOW,0.3573670779346616
+95,The update broke existing functionality.,technical,LOW,0.44768426018430957
+96,How do I add a secondary email?,account,LOW,0.3968660707269984
+97,The delivery was returned to sender.,delivery,LOW,0.45165118673151233
+98,I need customer support phone number.,general,LOW,0.3905506717416804
+99,The chargeback was processed.,billing,HIGH,0.34734994280995485
+100,The system is down for maintenance.,technical,HIGH,0.4181942428531095
